@@ -9,6 +9,11 @@
     "./bridge-client": "./lib/bridge-client.js",
     "./package.json": "./package.json"
   },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
   "license": "MIT",
   "engines": {
     "node": ">=22.13"
